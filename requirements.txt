@@ -1,0 +1,3 @@
+Python 3.8 or higher
+pandas library
+Any code editor like VS Code or PyCharm.
