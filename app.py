@@ -12,7 +12,6 @@ if not os.path.exists(FILE_NAME):
     df.to_csv(FILE_NAME, index=False)
 # Load data
 df = pd.read_csv(FILE_NAME)
-
 while True:
     print("\nExpense Tracker Menu")
     print("1. Add Expense")
