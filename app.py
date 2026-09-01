@@ -10,7 +10,6 @@ FILE_NAME = "expenses.csv"
 if not os.path.exists(FILE_NAME):
     df = pd.DataFrame(columns=["Date", "Category", "Description", "Amount"])
     df.to_csv(FILE_NAME, index=False)
-
 # Load data
 df = pd.read_csv(FILE_NAME)
 
