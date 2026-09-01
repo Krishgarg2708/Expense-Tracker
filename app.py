@@ -1,6 +1,5 @@
 # Expense Tracker Project
 # Author: Krish Garg
-
 import pandas as pd
 import os
 
